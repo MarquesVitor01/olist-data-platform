@@ -388,6 +388,6 @@ Possíveis evoluções:
 
 ## Autoria
 
-Projeto desenvolvido por Vitor Marques Silva e equipe, no contexto da Pós Tech FIAP em Data Analytics.
+Projeto desenvolvido por Enzo Zampiere, Victor Okada e Vitor Marques Silva, no contexto da Pós Tech FIAP em Data Analytics.
 
 Os dados de origem pertencem aos respectivos responsáveis e devem ser utilizados conforme os termos de disponibilização do conjunto original.
